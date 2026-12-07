@@ -25,7 +25,6 @@ This project analyses Netflix Movies and TV Shows data using Microsoft Power BI.
 ## Project Files
 - `Netflix.pbix` – Power BI dashboard
 - `netflix_titles.csv` – Original dataset
-- `cleaned_dataset.csv` – Cleaned dataset
 - `Netflix_Page1.png` – Dashboard screenshot
 - `Netflix_Page2.png` – Dashboard screenshot
 
